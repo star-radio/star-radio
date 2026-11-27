@@ -1,0 +1,14 @@
+{
+  "id": "/",
+  "name": "STAR RADIO Music Portal",
+  "short_name": "STAR RADIO",
+  "description": "Listen live to STAR RADIO and explore the Music Portal.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#070411",
+  "theme_color": "#070411",
+  "icons": [
+    { "src": "/logo.png", "sizes": "any", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
